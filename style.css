@@ -57,12 +57,7 @@ header .subtitle {
   color: var(--text-muted);
 }
 
-header .lab {
-  margin-top: 0.2rem;
-  font-size: 0.95rem;
-}
-
-header .lab a {
+header .subtitle a {
   color: var(--accent);
   font-weight: 500;
 }
@@ -119,6 +114,45 @@ section p {
 }
 
 section p:last-child { margin-bottom: 0; }
+
+/* ── Publication list ───────────────────────────────────────── */
+.pub-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.pub {
+  padding-left: 1rem;
+  border-left: 3px solid var(--accent-light);
+}
+
+.pub-title {
+  display: block;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.2rem;
+  line-height: 1.4;
+}
+
+.pub-authors {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0.15rem;
+}
+
+.pub-venue {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.pub-venue .pub-year {
+  font-weight: 600;
+  color: var(--accent);
+}
 
 /* ── About grid ─────────────────────────────────────────────── */
 .about-grid {
