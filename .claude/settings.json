@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "PowerShell(gh auth status)"
+      "PowerShell(gh auth status)",
+      "WebFetch(domain:scholar.google.com)",
+      "WebFetch(domain:raw.githubusercontent.com)"
     ]
   }
 }
