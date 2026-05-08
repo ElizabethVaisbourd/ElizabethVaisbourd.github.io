@@ -179,6 +179,7 @@ section h2 {
   transition: background 0.15s, color 0.15s;
 }
 .pub-badge:hover { text-decoration: none; }
+.pub-badge i { font-size: 0.65rem; opacity: 0.8; margin-right: 0.3rem; }
 
 /* badge colors */
 .badge-mbio     { background: #dbeafe; color: #1e40af; }
